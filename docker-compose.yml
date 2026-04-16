@@ -1,0 +1,7 @@
+services:
+  landing-page:
+    build: .
+    container_name: robog-landing
+    ports:
+      - "5555:80"  
+    restart: always
